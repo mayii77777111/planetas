@@ -1,0 +1,20 @@
+ planeta_5 ={
+
+    "nombre":"Jupiter",
+    "nombre": 5,
+    "radio":69, 911,
+    "tieneanillo":true,
+    "habitable": false
+};
+
+ planeta_3={
+    "nombre":"tierra",
+    "numero": 3,
+    "continentes": [{"nomre":"America","paises": ["Argentina","Uruguay","chile,","peru"]},
+                   {"nombre":"Asia","paises": ["japon","china","Inia","Rusia"]}],
+                   
+                   "radio":6,371,
+                   "tieneanillos":false,
+                   "habitable":true
+
+};
